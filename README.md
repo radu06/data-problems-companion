@@ -70,7 +70,7 @@ Result: 61/61 passed; 0 failed.
 ```
 
 It also prints the Python, pandas and NumPy versions and the elapsed time.
-See [VERIFICATION_RC3.txt](VERIFICATION_RC3.txt) for the recorded test results.
+See [VERIFICATION.txt](VERIFICATION.txt) for the recorded test results.
 
 ## Run one problem
 
@@ -132,8 +132,8 @@ or `-OO` options or with `PYTHONOPTIMIZE` enabled. These options disable
 | `problem_*.csv` | 74 CSV input files in the repository root. |
 | `problem_*.json` | 3 JSON input files in the repository root. |
 | [verify_examples.py](verify_examples.py) | Runs and checks the complete suite. |
-| [requirements.txt](requirements.txt) | Exact package versions used for the RC3 environment. |
-| [VERIFICATION_RC3.txt](VERIFICATION_RC3.txt) | Test environment and recorded results. |
+| [requirements.txt](requirements.txt) | Exact package versions used for the environment. |
+| [VERIFICATION.txt](VERIFICATION.txt) | Test environment and recorded results. |
 | [.gitignore](.gitignore) | Excludes local environments, caches and editor files from Git. |
 
 | Book section | Problems |
@@ -150,7 +150,7 @@ or `-OO` options or with `PYTHONOPTIMIZE` enabled. These options disable
 
 ## Tested environment
 
-RC3 was verified on Linux with the following environment:
+Was verified on Linux with the following environment:
 
 | Component | Version |
 | --- | --- |
@@ -176,7 +176,7 @@ data and Python code.
 | --- | --- |
 | `ModuleNotFoundError` or an import error | Run the installation command with the same `.venv` Python used to execute the examples. |
 | `FileNotFoundError` for a CSV or JSON file | Run individual examples from the repository root. Extract the complete archive and keep input filenames unchanged. |
-| A missing or unexpected example | Check that `examples` contains exactly `problem_01.py` through `problem_61.py`. Use the RC3 companion with the RC3 manuscript. |
+| A missing or unexpected example | Check that `examples` contains exactly `problem_01.py` through `problem_61.py`. Use the companion with the book. |
 | A refused run because assertions are disabled | Remove `-O`/`-OO`, unset `PYTHONOPTIMIZE` and run the verifier again. |
 | A failed assertion | Use the pinned environment and the original input files. Keep the script number and full traceback when reporting the issue. |
 
