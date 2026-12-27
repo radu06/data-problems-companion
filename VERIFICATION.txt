@@ -1,0 +1,121 @@
+COMPANION FILES RC3 - GITHUB PACKAGE VERIFICATION
+Test date: 27 December 2026
+Platform: Linux
+
+A new isolated Python virtual environment was created. All packages were
+installed from requirements.txt using the public Python Package Index.
+The commands were run from the companion root.
+
+Tested environment:
+Python: 3.12.16
+numpy: 2.3.5
+pandas: 2.2.3
+python-dateutil: 4.0.0
+pytz: 2026.6
+tzdata: 2026.6
+
+Installation and individual-example checks:
+PASS package installation from requirements.txt
+PASS ./.venv/bin/python -m pip check
+     No broken requirements found.
+PASS ./.venv/bin/python examples/problem_01.py
+     Exit code 0; no console output, as expected.
+
+Complete-suite command: ./.venv/bin/python verify_examples.py
+Each example ran in a separate Python process, with assertions enabled.
+The default timeout was 60 seconds per example.
+
+Data Problems - Edition 1.0 RC3 companion verification
+Python: 3.12.16
+pandas: 2.2.3
+numpy: 2.3.5
+Assertions enabled; each example runs in a separate process.
+PASS problem_01.py
+PASS problem_02.py
+PASS problem_03.py
+PASS problem_04.py
+PASS problem_05.py
+PASS problem_06.py
+PASS problem_07.py
+PASS problem_08.py
+PASS problem_09.py
+PASS problem_10.py
+PASS problem_11.py
+PASS problem_12.py
+PASS problem_13.py
+PASS problem_14.py
+PASS problem_15.py
+PASS problem_16.py
+PASS problem_17.py
+PASS problem_18.py
+PASS problem_19.py
+PASS problem_20.py
+PASS problem_21.py
+PASS problem_22.py
+PASS problem_23.py
+PASS problem_24.py
+PASS problem_25.py
+PASS problem_26.py
+PASS problem_27.py
+PASS problem_28.py
+PASS problem_29.py
+PASS problem_30.py
+PASS problem_31.py
+PASS problem_32.py
+PASS problem_33.py
+PASS problem_34.py
+PASS problem_35.py
+PASS problem_36.py
+PASS problem_37.py
+PASS problem_38.py
+PASS problem_39.py
+PASS problem_40.py
+PASS problem_41.py
+PASS problem_42.py
+PASS problem_43.py
+PASS problem_44.py
+PASS problem_45.py
+PASS problem_46.py
+PASS problem_47.py
+PASS problem_48.py
+PASS problem_49.py
+PASS problem_50.py
+PASS problem_51.py
+PASS problem_52.py
+PASS problem_53.py
+PASS problem_54.py
+PASS problem_55.py
+PASS problem_56.py
+PASS problem_57.py
+PASS problem_58.py
+PASS problem_59.py
+PASS problem_60.py
+PASS problem_61.py
+
+Result: 61/61 passed; 0 failed.
+Elapsed: 17.48 seconds.
+
+Earlier verifier behavior checks (27 December 2026):
+These checks used separate temporary test fixtures. The verifier is unchanged
+since that successful validation.
+PASS independent_processes
+PASS assertion_failure_and_continue
+PASS missing_input_is_failure
+PASS missing_example_rejected
+PASS unexpected_example_rejected
+PASS optimization_flag_rejected
+PASS optimization_environment_rejected
+PASS timeout_is_failure_and_continue
+PASS nonfinite_timeout_rejected
+
+GitHub package checks:
+PASS all 61 original example scripts preserved byte for byte
+PASS all 77 original data files preserved byte for byte
+PASS verify_examples.py preserved byte for byte
+PASS requirements.txt pins match the clean installation
+PASS README local file links and nine problem ranges checked
+PASS archive member names are unique and archive integrity checks pass
+
+New files: README.md, requirements.txt, .gitignore.
+Updated file: VERIFICATION.txt.
+The virtual environment, caches and temporary test files are not included.
