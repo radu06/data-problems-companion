@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "profile": {}
+  },
+  {
+    "id": 2,
+    "profile": {
+      "phone": null
+    }
+  },
+  {
+    "id": 3,
+    "profile": {
+      "phone": ""
+    }
+  }
+]

@@ -1,0 +1,6 @@
+customer_id,market_code,revenue
+1001,NA,1200
+1002,EU,1500
+1003,,900
+1004,NA,800
+1005,APAC,1100

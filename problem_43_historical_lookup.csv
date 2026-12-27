@@ -1,0 +1,5 @@
+kind,code,effective_from,effective_to,label,event_date,amount
+lookup,A,2025-01-01,2025-12-31,Legacy A,,
+lookup,A,2026-01-01,,Current A,,
+fact,A,,, ,2025-06-01,10
+fact,A,,, ,2026-06-01,20

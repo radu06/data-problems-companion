@@ -1,0 +1,12 @@
+# Data Problems companion files - first edition, RC3
+# Tested with Python 3.12.16. Use Python 3.12 for this environment.
+# Install with: python -m pip install -r requirements.txt
+
+# Libraries used by the examples
+numpy==2.3.5
+pandas==2.2.3
+
+# pandas dependencies, pinned to the tested environment
+python-dateutil==4.0.0
+pytz==2026.6
+tzdata==2026.6

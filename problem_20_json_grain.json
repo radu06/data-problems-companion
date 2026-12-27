@@ -1,0 +1,26 @@
+[
+  {
+    "order_id": "O1",
+    "total": 30,
+    "items": [
+      {
+        "sku": "A",
+        "qty": 1
+      },
+      {
+        "sku": "B",
+        "qty": 2
+      }
+    ],
+    "payments": [
+      {
+        "payment_id": "P1",
+        "amount": 20
+      },
+      {
+        "payment_id": "P2",
+        "amount": 10
+      }
+    ]
+  }
+]

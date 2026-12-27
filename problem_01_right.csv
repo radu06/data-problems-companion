@@ -1,0 +1,5 @@
+record_id,amount,status
+R1,20,B
+R1,10,A
+R2,30,A
+R3,40,A

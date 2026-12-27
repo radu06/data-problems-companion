@@ -1,0 +1,6 @@
+customer_id,email,phone,segment
+C001,a@example.com,111,A
+C002,b@example.com,222,B
+C003,,333,A
+C004,d@example.com,,B
+C005,e@example.com,555,

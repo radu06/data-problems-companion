@@ -1,0 +1,5 @@
+customer_id,status,score
+C001,active,10
+C002,inactive,20
+C003,active,30
+C004,inactive,40

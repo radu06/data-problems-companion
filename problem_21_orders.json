@@ -1,0 +1,31 @@
+[
+  {
+    "order_id": "O1001",
+    "customer_id": "C001",
+    "items": [
+      {
+        "sku": "P1",
+        "qty": 1
+      },
+      {
+        "sku": "P2",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "order_id": "O1002",
+    "customer_id": "C002",
+    "items": [
+      {
+        "sku": "P3",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "order_id": "O1003",
+    "customer_id": "C003",
+    "items": []
+  }
+]

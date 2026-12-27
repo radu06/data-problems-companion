@@ -1,0 +1,3 @@
+customer_id,status,status
+C001,active,verified
+C002,inactive,pending

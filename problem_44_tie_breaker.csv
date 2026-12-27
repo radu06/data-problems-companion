@@ -1,0 +1,6 @@
+customer_id,event_time,sequence,status
+C001,2026-01-10 09:00:00,1,Pending
+C001,2026-01-10 09:00:00,2,Approved
+C001,2026-01-09 18:00:00,1,Created
+C002,2026-02-01 12:00:00,1,Active
+C002,2026-02-01 12:00:00,2,Suspended

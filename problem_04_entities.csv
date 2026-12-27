@@ -1,0 +1,6 @@
+row_id,customer_id,email,city
+1,C001,anna@example.com,Bucharest
+2,C002,bogdan@example.com,Cluj
+3,C001,anna.new@example.com,Bucharest
+4,C003,carla@example.com,Iasi
+5,C002,bogdan@example.com,Cluj-Napoca
